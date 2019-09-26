@@ -1,0 +1,1 @@
+This is a page that can be linked from the Home page.
