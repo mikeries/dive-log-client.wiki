@@ -1,1 +1,1 @@
-This is a page that can be linked from the Home page.
+This is a page that can be linked from the [Home](https://github.com/mikeries/dive-log-client/wiki) page.
